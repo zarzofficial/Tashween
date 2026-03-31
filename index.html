@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tashween - Building Materials Store | تشوين لمواد البناء">
+    <title>Tashween | تشوين</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="tashween-logo.svg" type="image/svg+xml">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-trowel-bricks"></i> Tashween <span class="ar-title">تشوين</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#bricks">الطوب</a>
+                <a href="#steel">الحديد</a>
+                <a href="#pipes">المواسير</a>
+                <a href="#cement">الأسمنت</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="floating-cart-btn-nav" id="floatingCartBtn">
+                    <i class="fa-solid fa-cart-shopping"></i> السلة
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <div class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenu">
+        <span class="close-btn" id="closeBtn"><i class="fa-solid fa-xmark"></i></span>
+        <nav class="mobile-links">
+            <a href="#bricks">الطوب (Bricks)</a>
+            <a href="#steel">الحديد (Steel)</a>
+            <a href="#pipes">المواسير (Pipes)</a>
+            <a href="#cement">الأسمنت (Cement)</a>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero bg-light">
+        <div class="container hero-content text-center">
+            <h1 class="hero-title">Tashween <span class="highlight">تشوين</span></h1>
+            <p class="hero-subtitle">متجرك الأول لمواد البناء عالية الجودة والموثوقة<br> 
+            <span class="en">Your Trusted Store for High-Quality Building Materials</span></p>
+            <a href="#bricks" class="btn btn-primary">تصفح المنتجات <i class="fa-solid fa-arrow-down"></i></a>
+        </div>
+    </section>
+
+    <main class="main-content">
+        <!-- 🧱 A. Bricks Section -->
+        <section class="product-section section-padding" id="bricks">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">الطوب <span class="en">Bricks</span></h2>
+                    <div class="divider mx-auto"></div>
+                </div>
+
+                <div class="items-grid">
+                    <!-- Red Clay Bricks -->
+                    <div class="menu-item card" data-unit-price="25" data-unit-step="1000" data-unit-name="طوبة">
+                        <span class="offer-badge" style="position: absolute; top: 15px; right: -30px; background: #ef4444; color: white; padding: 5px 40px; transform: rotate(45deg); font-weight: bold; font-size: 0.9rem; z-index: 10; font-family: var(--font-ar); box-shadow: 0 2px 4px rgba(0,0,0,0.2);">عرض خاص</span>
+                        <div class="item-img-wrapper" style="border-radius: 12px 12px 0 0; overflow: hidden; position: relative;">
+                            <img src="red-brick.jpg" alt="Red Clay Bricks">
+                        </div>
+                        <div class="item-content" style="display: flex; flex-direction: column; flex: 1;">
+                            <h3 class="item-title" style="margin-bottom: 5px;">طوب أحمر <span class="en">| Red Clay Bricks</span></h3>
+                            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 10px;">سعر الطوبة: 25 SD</p>
+                            <div style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 15px;">
+                                <del style="color: #94a3b8; font-size: 1.1rem; font-family: var(--font-en);">30,000 SD</del>
+                                <span class="item-price" style="color: #ef4444; font-size: 1.5rem; font-weight: bold;">25,000</span> <span style="font-size: 0.8rem; color: #94a3b8;">/ ألف</span>
+                            </div>
+                            <div class="card-action" style="margin-top: auto;">
+                                <div class="qty-selector" style="display: flex; align-items: center; justify-content: space-between; border: 1px solid var(--border-color); border-radius: 8px; padding: 5px; margin-bottom: 10px;">
+                                    <button class="minus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-minus"></i></button>
+                                    <input type="number" class="card-qty-input" value="1000" min="1000" step="1000" style="width: 80px; text-align: center; border: none; font-weight: bold; font-size: 1rem; outline: none; font-family: var(--font-en);">
+                                    <button class="plus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-plus"></i></button>
+                                </div>
+                                <button class="add-to-cart-direct-btn btn w-100 justify-content-center" style="background: #ef4444; color: #fff; border-radius: 8px; font-weight: bold; cursor: pointer; border:none; padding: 10px;">إضافة <i class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cement Bricks -->
+                    <div class="menu-item card" data-unit-price="40" data-unit-step="100" data-unit-name="طوبة">
+                        <div class="item-img-wrapper" style="border-radius: 12px 12px 0 0; overflow: hidden; position: relative;">
+                            <img src="cement-brick.jpg" alt="Cement Bricks">
+                        </div>
+                        <div class="item-content" style="display: flex; flex-direction: column; flex: 1;">
+                            <h3 class="item-title" style="margin-bottom: 5px;">طوب بلك (أسمنتي) <span class="en">| Cement Bricks</span></h3>
+                            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 10px;">سعر الطوبة: 40 SD</p>
+                            <div style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 15px;">
+                                <span class="item-price" style="color: var(--primary); font-size: 1.5rem; font-weight: bold;">4,000</span> <span style="font-size: 0.8rem; color: #94a3b8;">/ مئة</span>
+                            </div>
+                            <div class="card-action" style="margin-top: auto;">
+                                <div class="qty-selector" style="display: flex; align-items: center; justify-content: space-between; border: 1px solid var(--border-color); border-radius: 8px; padding: 5px; margin-bottom: 10px;">
+                                    <button class="minus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-minus"></i></button>
+                                    <input type="number" class="card-qty-input" value="100" min="100" step="100" style="width: 80px; text-align: center; border: none; font-weight: bold; font-size: 1rem; outline: none; font-family: var(--font-en);">
+                                    <button class="plus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-plus"></i></button>
+                                </div>
+                                <button class="add-to-cart-direct-btn btn w-100 justify-content-center" style="background: var(--primary); color: #fff; border-radius: 8px; font-weight: bold; cursor: pointer; border:none; padding: 10px;">إضافة <i class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Foundation Stone -->
+                    <div class="menu-item card" style="position: relative;" data-unit-price="105000" data-unit-step="1" data-unit-name="لوري">
+                        <!-- Sale Badge -->
+                        <span class="offer-badge" style="position: absolute; top: 15px; right: -30px; background: #ef4444; color: white; padding: 5px 40px; transform: rotate(45deg); font-weight: bold; font-size: 0.9rem; z-index: 10; font-family: var(--font-ar); box-shadow: 0 2px 4px rgba(0,0,0,0.2);">عرض خاص</span>
+                        <div class="item-img-wrapper" style="border-radius: 12px 12px 0 0; overflow: hidden; position: relative;">
+                            <img src="foundation-stone.jpg" alt="Foundation Stone">
+                        </div>
+                        <div class="item-content" style="display: flex; flex-direction: column; flex: 1;">
+                            <h3 class="item-title" style="margin-bottom: 5px;">حجر أساس <span class="en">| Foundation Stone</span></h3>
+                            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 10px;">سعر اللوري: 105,000 SD</p>
+                            <div style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 15px;">
+                                <del style="color: #94a3b8; font-size: 1.1rem; font-family: var(--font-en);">120,000 SD</del>
+                                <span class="item-price" style="color: #ef4444; font-size: 1.5rem; font-weight: bold;">105,000</span> <span style="font-size: 0.8rem; color: #94a3b8;">/ لوري</span>
+                            </div>
+                            <div class="card-action" style="margin-top: auto;">
+                                <div class="qty-selector" style="display: flex; align-items: center; justify-content: space-between; border: 1px solid var(--border-color); border-radius: 8px; padding: 5px; margin-bottom: 10px;">
+                                    <button class="minus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-minus"></i></button>
+                                    <input type="number" class="card-qty-input" value="1" min="1" step="1" style="width: 80px; text-align: center; border: none; font-weight: bold; font-size: 1rem; outline: none; font-family: var(--font-en);">
+                                    <button class="plus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-plus"></i></button>
+                                </div>
+                                <button class="add-to-cart-direct-btn btn w-100 justify-content-center" style="background: #ef4444; color: #fff; border-radius: 8px; font-weight: bold; cursor: pointer; border:none; padding: 10px;">إضافة <i class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 🔩 B. Steel Section -->
+        <section class="product-section bg-light section-padding" id="steel">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">الحديد <span class="en">Steel</span></h2>
+                    <div class="divider mx-auto"></div>
+                </div>
+
+                <div class="items-grid">
+                    <!-- Rectangular Steel Bars -->
+                    <div class="menu-item card" data-unit-price="900000" data-unit-step="1" data-unit-name="طن" style="position: relative;">
+                        <span class="offer-badge" style="position: absolute; top: 15px; right: -30px; background: #ef4444; color: white; padding: 5px 40px; transform: rotate(45deg); font-weight: bold; font-size: 0.9rem; z-index: 10; font-family: var(--font-ar); box-shadow: 0 2px 4px rgba(0,0,0,0.2);">عرض خاص</span>
+                        <div class="item-img-wrapper" style="border-radius: 12px 12px 0 0; overflow: hidden; position: relative;">
+                            <img src="rectangular-steel.jpg" alt="Rectangular Steel Bars">
+                        </div>
+                        <div class="item-content" style="display: flex; flex-direction: column; flex: 1;">
+                            <h3 class="item-title" style="margin-bottom: 5px;">حديد مستطيل <span class="en">| Rectangular Steel Bars</span></h3>
+                            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 10px;">سعر الطن: 900,000 SD</p>
+                            <div style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 15px;">
+                                <del style="color: #94a3b8; font-size: 1.1rem; font-family: var(--font-en);">950,000 SD</del>
+                                <span class="item-price" style="color: #ef4444; font-size: 1.5rem; font-weight: bold;">900,000</span> <span style="font-size: 0.8rem; color: #94a3b8;">/ طن</span>
+                            </div>
+                            <div class="card-action" style="margin-top: auto;">
+                                <div class="qty-selector" style="display: flex; align-items: center; justify-content: space-between; border: 1px solid var(--border-color); border-radius: 8px; padding: 5px; margin-bottom: 10px;">
+                                    <button class="minus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-minus"></i></button>
+                                    <input type="number" class="card-qty-input" value="1" min="1" step="1" style="width: 80px; text-align: center; border: none; font-weight: bold; font-size: 1rem; outline: none; font-family: var(--font-en);">
+                                    <button class="plus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-plus"></i></button>
+                                </div>
+                                <button class="add-to-cart-direct-btn btn w-100 justify-content-center" style="background: #ef4444; color: #fff; border-radius: 8px; font-weight: bold; cursor: pointer; border:none; padding: 10px;">إضافة <i class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Round Steel Bars -->
+                    <div class="menu-item card" data-unit-price="950000" data-unit-step="1" data-unit-name="طن">
+                        <div class="item-img-wrapper" style="border-radius: 12px 12px 0 0; overflow: hidden; position: relative;">
+                            <img src="rebar.jpg" alt="Round Steel Bars">
+                        </div>
+                        <div class="item-content" style="display: flex; flex-direction: column; flex: 1;">
+                            <h3 class="item-title" style="margin-bottom: 5px;">حديد تسليح (دائري) <span class="en">| Round Steel Bars (Rebar)</span></h3>
+                            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 10px;">سعر الطن: 950,000 SD</p>
+                            <div style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 15px;">
+                                <span class="item-price" style="color: var(--primary); font-size: 1.5rem; font-weight: bold;">950,000</span> <span style="font-size: 0.8rem; color: #94a3b8;">/ طن</span>
+                            </div>
+                            <div class="card-action" style="margin-top: auto;">
+                                <div class="qty-selector" style="display: flex; align-items: center; justify-content: space-between; border: 1px solid var(--border-color); border-radius: 8px; padding: 5px; margin-bottom: 10px;">
+                                    <button class="minus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-minus"></i></button>
+                                    <input type="number" class="card-qty-input" value="1" min="1" step="1" style="width: 80px; text-align: center; border: none; font-weight: bold; font-size: 1rem; outline: none; font-family: var(--font-en);">
+                                    <button class="plus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-plus"></i></button>
+                                </div>
+                                <button class="add-to-cart-direct-btn btn w-100 justify-content-center" style="background: var(--primary); color: #fff; border-radius: 8px; font-weight: bold; cursor: pointer; border:none; padding: 10px;">إضافة <i class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Zinc -->
+                    <div class="menu-item card" data-unit-price="18000" data-unit-step="1" data-unit-name="لوح">
+                        <div class="item-img-wrapper" style="border-radius: 12px 12px 0 0; overflow: hidden; position: relative;">
+                            <img src="zinc.png" alt="Zinc">
+                        </div>
+                        <div class="item-content" style="display: flex; flex-direction: column; flex: 1;">
+                            <h3 class="item-title" style="margin-bottom: 5px;">زنك <span class="en">| Zinc</span></h3>
+                            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 10px;">سعر اللوح: 18,000 SD</p>
+                            <div style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 15px;">
+                                <span class="item-price" style="color: var(--primary); font-size: 1.5rem; font-weight: bold;">18,000</span> <span style="font-size: 0.8rem; color: #94a3b8;">/ لوح</span>
+                            </div>
+                            <div class="card-action" style="margin-top: auto;">
+                                <div class="qty-selector" style="display: flex; align-items: center; justify-content: space-between; border: 1px solid var(--border-color); border-radius: 8px; padding: 5px; margin-bottom: 10px;">
+                                    <button class="minus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-minus"></i></button>
+                                    <input type="number" class="card-qty-input" value="1" min="1" step="1" style="width: 80px; text-align: center; border: none; font-weight: bold; font-size: 1rem; outline: none; font-family: var(--font-en);">
+                                    <button class="plus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-plus"></i></button>
+                                </div>
+                                <button class="add-to-cart-direct-btn btn w-100 justify-content-center" style="background: var(--primary); color: #fff; border-radius: 8px; font-weight: bold; cursor: pointer; border:none; padding: 10px;">إضافة <i class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Beam -->
+                    <div class="menu-item card" data-unit-price="150000" data-unit-step="1" data-unit-name="قطعة">
+                        <div class="item-img-wrapper" style="border-radius: 12px 12px 0 0; overflow: hidden; position: relative;">
+                            <img src="beam.png" alt="Beam">
+                        </div>
+                        <div class="item-content" style="display: flex; flex-direction: column; flex: 1;">
+                            <h3 class="item-title" style="margin-bottom: 5px;">كمر <span class="en">| Beam</span></h3>
+                            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 10px;">سعر القطعة: 150,000 SD</p>
+                            <div style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 15px;">
+                                <span class="item-price" style="color: var(--primary); font-size: 1.5rem; font-weight: bold;">150,000</span> <span style="font-size: 0.8rem; color: #94a3b8;">/ قطعة</span>
+                            </div>
+                            <div class="card-action" style="margin-top: auto;">
+                                <div class="qty-selector" style="display: flex; align-items: center; justify-content: space-between; border: 1px solid var(--border-color); border-radius: 8px; padding: 5px; margin-bottom: 10px;">
+                                    <button class="minus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-minus"></i></button>
+                                    <input type="number" class="card-qty-input" value="1" min="1" step="1" style="width: 80px; text-align: center; border: none; font-weight: bold; font-size: 1rem; outline: none; font-family: var(--font-en);">
+                                    <button class="plus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-plus"></i></button>
+                                </div>
+                                <button class="add-to-cart-direct-btn btn w-100 justify-content-center" style="background: var(--primary); color: #fff; border-radius: 8px; font-weight: bold; cursor: pointer; border:none; padding: 10px;">إضافة <i class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 🧵 C. Pipes Section -->
+        <section class="product-section section-padding" id="pipes">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">المواسير <span class="en">Pipes</span></h2>
+                    <div class="divider mx-auto"></div>
+                </div>
+
+                <div class="items-grid">
+                    <!-- Pipes -->
+                    <div class="menu-item card" data-unit-price="12000" data-unit-step="1" data-unit-name="قطعة">
+                        <div class="item-img-wrapper" style="border-radius: 12px 12px 0 0; overflow: hidden; position: relative;">
+                            <img src="pipes.jpg" alt="Industrial Pipes">
+                        </div>
+                        <div class="item-content" style="display: flex; flex-direction: column; flex: 1;">
+                            <h3 class="item-title" style="margin-bottom: 5px;">مواسير بلاستيك <span class="en">| PVC Pipes (Various Sizes)</span></h3>
+                            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 10px;">سعر القطعة: 12,000 SD</p>
+                            <div style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 15px;">
+                                <span class="item-price" style="color: var(--primary); font-size: 1.5rem; font-weight: bold;">12,000</span> <span style="font-size: 0.8rem; color: #94a3b8;">/ قطعة</span>
+                            </div>
+                            <div class="card-action" style="margin-top: auto;">
+                                <div class="qty-selector" style="display: flex; align-items: center; justify-content: space-between; border: 1px solid var(--border-color); border-radius: 8px; padding: 5px; margin-bottom: 10px;">
+                                    <button class="minus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-minus"></i></button>
+                                    <input type="number" class="card-qty-input" value="1" min="1" step="1" style="width: 80px; text-align: center; border: none; font-weight: bold; font-size: 1rem; outline: none; font-family: var(--font-en);">
+                                    <button class="plus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-plus"></i></button>
+                                </div>
+                                <button class="add-to-cart-direct-btn btn w-100 justify-content-center" style="background: var(--primary); color: #fff; border-radius: 8px; font-weight: bold; cursor: pointer; border:none; padding: 10px;">إضافة <i class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Steel Pipes -->
+                    <div class="menu-item card" data-unit-price="35000" data-unit-step="1" data-unit-name="قطعة" style="position: relative;">
+                        <span class="offer-badge" style="position: absolute; top: 15px; right: -30px; background: #ef4444; color: white; padding: 5px 40px; transform: rotate(45deg); font-weight: bold; font-size: 0.9rem; z-index: 10; font-family: var(--font-ar); box-shadow: 0 2px 4px rgba(0,0,0,0.2);">عرض خاص</span>
+                        <div class="item-img-wrapper" style="border-radius: 12px 12px 0 0; overflow: hidden; position: relative;">
+                            <img src="pipes.jpg" alt="Steel Pipes">
+                        </div>
+                        <div class="item-content" style="display: flex; flex-direction: column; flex: 1;">
+                            <h3 class="item-title" style="margin-bottom: 5px;">مواسير حديد <span class="en">| Steel Pipes</span></h3>
+                            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 10px;">سعر القطعة: 35,000 SD</p>
+                            <div style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 15px;">
+                                <del style="color: #94a3b8; font-size: 1.1rem; font-family: var(--font-en);">38,000 SD</del>
+                                <span class="item-price" style="color: #ef4444; font-size: 1.5rem; font-weight: bold;">35,000</span> <span style="font-size: 0.8rem; color: #94a3b8;">/ قطعة</span>
+                            </div>
+                            <div class="card-action" style="margin-top: auto;">
+                                <div class="qty-selector" style="display: flex; align-items: center; justify-content: space-between; border: 1px solid var(--border-color); border-radius: 8px; padding: 5px; margin-bottom: 10px;">
+                                    <button class="minus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-minus"></i></button>
+                                    <input type="number" class="card-qty-input" value="1" min="1" step="1" style="width: 80px; text-align: center; border: none; font-weight: bold; font-size: 1rem; outline: none; font-family: var(--font-en);">
+                                    <button class="plus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-plus"></i></button>
+                                </div>
+                                <button class="add-to-cart-direct-btn btn w-100 justify-content-center" style="background: #ef4444; color: #fff; border-radius: 8px; font-weight: bold; cursor: pointer; border:none; padding: 10px;">إضافة <i class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 🏗️ D. Cement Section -->
+        <section class="product-section bg-light section-padding" id="cement">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">الأسمنت <span class="en">Cement</span></h2>
+                    <div class="divider mx-auto"></div>
+                </div>
+
+                <div class="items-grid">
+                    <!-- Atbara Cement -->
+                    <div class="menu-item card" data-unit-price="15000" data-unit-step="1" data-unit-name="شيكارة" style="position: relative;">
+                        <!-- Sale Badge -->
+                        <span class="offer-badge" style="position: absolute; top: 15px; right: -30px; background: #ef4444; color: white; padding: 5px 40px; transform: rotate(45deg); font-weight: bold; font-size: 0.9rem; z-index: 10; font-family: var(--font-ar); box-shadow: 0 2px 4px rgba(0,0,0,0.2);">عرض خاص</span>
+                        <div class="item-img-wrapper" style="border-radius: 12px 12px 0 0; overflow: hidden; position: relative;">
+                            <!-- White background style illustration for Cement Bag -->
+                            <img src="atbara-cement.jpg" alt="Atbara Cement">
+                        </div>
+                        <div class="item-content" style="display: flex; flex-direction: column; flex: 1;">
+                            <h3 class="item-title" style="margin-bottom: 5px;">أسمنت عطبرة <span class="en">| Atbara Cement</span></h3>
+                            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 10px;">سعر الشيكارة: 15,000 SD</p>
+                            <div style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 15px;">
+                                <del style="color: #94a3b8; font-size: 1.1rem; font-family: var(--font-en);">16,000 SD</del>
+                                <span class="item-price" style="color: #ef4444; font-size: 1.5rem; font-weight: bold;">15,000</span> <span style="font-size: 0.8rem; color: #94a3b8;">/ شيكارة</span>
+                            </div>
+                            <div class="card-action" style="margin-top: auto;">
+                                <div class="qty-selector" style="display: flex; align-items: center; justify-content: space-between; border: 1px solid var(--border-color); border-radius: 8px; padding: 5px; margin-bottom: 10px;">
+                                    <button class="minus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-minus"></i></button>
+                                    <input type="number" class="card-qty-input" value="1" min="1" step="1" style="width: 80px; text-align: center; border: none; font-weight: bold; font-size: 1rem; outline: none; font-family: var(--font-en);">
+                                    <button class="plus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-plus"></i></button>
+                                </div>
+                                <button class="add-to-cart-direct-btn btn w-100 justify-content-center" style="background: #ef4444; color: #fff; border-radius: 8px; font-weight: bold; cursor: pointer; border:none; padding: 10px;">إضافة <i class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Berber Cement -->
+                    <div class="menu-item card" data-unit-price="15000" data-unit-step="1" data-unit-name="شيكارة">
+                        <div class="item-img-wrapper" style="border-radius: 12px 12px 0 0; overflow: hidden; position: relative;">
+                            <!-- White background style illustration for Cement Bag -->
+                            <img src="berber-cement.jpg" alt="Berber Cement">
+                        </div>
+                        <div class="item-content" style="display: flex; flex-direction: column; flex: 1;">
+                            <h3 class="item-title" style="margin-bottom: 5px;">أسمنت بربر <span class="en">| Berber Cement</span></h3>
+                            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 10px;">سعر الشيكارة: 15,000 SD</p>
+                            <div style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 15px;">
+                                <span class="item-price" style="color: var(--primary); font-size: 1.5rem; font-weight: bold;">15,000</span> <span style="font-size: 0.8rem; color: #94a3b8;">/ شيكارة</span>
+                            </div>
+                            <div class="card-action" style="margin-top: auto;">
+                                <div class="qty-selector" style="display: flex; align-items: center; justify-content: space-between; border: 1px solid var(--border-color); border-radius: 8px; padding: 5px; margin-bottom: 10px;">
+                                    <button class="minus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-minus"></i></button>
+                                    <input type="number" class="card-qty-input" value="1" min="1" step="1" style="width: 80px; text-align: center; border: none; font-weight: bold; font-size: 1rem; outline: none; font-family: var(--font-en);">
+                                    <button class="plus" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--primary);"><i class="fa-solid fa-plus"></i></button>
+                                </div>
+                                <button class="add-to-cart-direct-btn btn w-100 justify-content-center" style="background: var(--primary); color: #fff; border-radius: 8px; font-weight: bold; cursor: pointer; border:none; padding: 10px;">إضافة <i class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer section-padding bg-dark text-white">
+        <div class="container">
+            <div class="footer-content text-center">
+                <h2><i class="fa-solid fa-trowel-bricks text-primary"></i> Tashween</h2>
+                <p>جميع مواد البناء التي تحتاجها تحت سقف واحد</p>
+                <div class="mt-4">
+                    <div class="quality-assurance" style="max-width: 700px; margin: 0 auto 30px; background: rgba(255, 255, 255, 0.03); padding: 30px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.08);">
+                        <h3 style="color: var(--primary); margin-bottom: 15px; font-size: 1.5rem;"><i class="fa-solid fa-medal"></i> لماذا تختارنا؟ جودة تدوم طويلاً</h3>
+                        <p style="color: #cbd5e1; font-size: 1.1rem; line-height: 1.8; margin-bottom: 0;">
+                            نحن لا نبيع مواد البناء فحسب، بل نُبني معاً أساسات ثابتة للمستقبل. تتميز جميع منتجاتنا بمطابقتها لأعلى معايير الجودة العالمية لضمان أقصى درجات الصلابة والمتانة لمشروعك.
+                            <strong style="color: #fff; display: block; margin-top: 10px; font-size: 1.15rem;">لا تتردد! اتخذ الخطوة نحو بناء مثالي، واتصل بنا الآن لتأمين طلبك.. نصلك أينما كنت!</strong>
+                        </p>
+                    </div>
+
+                    <h4 style="margin-bottom: 20px; font-size: 1.3rem;">📞 أرقام الاستفسار والطلب المباشر:</h4>
+                    <ul class="contact-numbers-list" style="list-style: none; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; margin-bottom: 40px;">
+                        <li>
+                            <a href="tel:0924666979" style="background-color: var(--primary); color: #fff; padding: 12px 25px; border-radius: 8px; display: inline-flex; align-items: center; gap: 10px; font-size: 1.25rem; font-weight: 700; font-family: var(--font-en); direction: ltr; transition: 0.3s; box-shadow: 0 4px 6px rgba(0,0,0,0.1);" onmouseover="this.style.transform='translateY(-3px)'; this.style.backgroundColor='var(--primary-hover)';" onmouseout="this.style.transform='translateY(0)'; this.style.backgroundColor='var(--primary)';">
+                                <i class="fa-solid fa-phone-volume"></i> 092 466 6979
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tel:0900005103" style="background-color: var(--primary); color: #fff; padding: 12px 25px; border-radius: 8px; display: inline-flex; align-items: center; gap: 10px; font-size: 1.25rem; font-weight: 700; font-family: var(--font-en); direction: ltr; transition: 0.3s; box-shadow: 0 4px 6px rgba(0,0,0,0.1);" onmouseover="this.style.transform='translateY(-3px)'; this.style.backgroundColor='var(--primary-hover)';" onmouseout="this.style.transform='translateY(0)'; this.style.backgroundColor='var(--primary)';">
+                                <i class="fa-solid fa-phone-volume"></i> 090 000 5103
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tel:0123713800" style="background-color: var(--primary); color: #fff; padding: 12px 25px; border-radius: 8px; display: inline-flex; align-items: center; gap: 10px; font-size: 1.25rem; font-weight: 700; font-family: var(--font-en); direction: ltr; transition: 0.3s; box-shadow: 0 4px 6px rgba(0,0,0,0.1);" onmouseover="this.style.transform='translateY(-3px)'; this.style.backgroundColor='var(--primary-hover)';" onmouseout="this.style.transform='translateY(0)'; this.style.backgroundColor='var(--primary)';">
+                                <i class="fa-solid fa-phone-volume"></i> 012 371 3800
+                            </a>
+                        </li>
+                    </ul>
+
+                    <p style="color: #64748b;">&copy; 2026 Tashween. جميع الحقوق محفوظة.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fa-solid fa-cart-shopping"></i> السلة</h3>
+            <button class="close-cart" id="closeCartBtn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items" id="cartItemsContainer">
+            <div class="empty-cart-msg">السلة فارغة</div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>الإجمالي:</span>
+                <span class="total-price text-primary" id="cartTotalPrice">0 <span class="currency">SD</span></span>
+            </div>
+            <button class="btn checkout-btn" id="checkoutBtn" style="background-color: #25D366; color:#fff; width:100%; border:none; padding:15px; border-radius:8px; font-weight:bold; cursor:pointer;">
+                <i class="fa-brands fa-whatsapp"></i> إتمام الطلب عبر واتساب
+            </button>
+        </div>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
